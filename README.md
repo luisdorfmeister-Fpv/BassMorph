@@ -3,13 +3,7 @@
 Ein Effekt-Plugin: Du legst es auf einen Mixer-Kanal (z. B. Drums, Gesang, Beatbox) und es macht daraus Bass.
 Es folgt der Lautstärke deines Eingangssignals (Envelope Follower) und steuert damit einen Wavetable-Oszillator, einen Sub und ein Filter.
 
-## Bauen (ohne Visual Studio) – GitHub Actions
-1. Neues privates Repository auf github.com anlegen.
-2. ALLE Dateien dieses Ordners hochladen, **auch den versteckten Ordner `.github`** (am besten per Drag & Drop in den Browser).
-3. Reiter **Actions** -> der Build startet automatisch (ca. 10 Minuten).
-4. Fertigen Lauf öffnen -> unten bei **Artifacts** `BassMorph-VST3-Windows` herunterladen und entpacken.
-5. Den Ordner `BassMorph.vst3` nach `C:\Program Files\Common Files\VST3` kopieren.
-6. FL Studio: Optionen -> Manage plugins -> **Find plugins**. Plugin auf einem Mixer-Slot laden.
+
 
 ## Bedienung
 - **Classic**: ein großer AMOUNT-Regler, Mix, Input/Output, Preset, Note und Wavetable.
